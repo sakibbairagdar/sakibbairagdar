@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Sakib 👋</h1>
 
-<h3 align="center">In this town, everybody says “comment for the link”.<br>I just built the link. Huss, huss, huss. 🤫</h3>
+<h3 align="center">In this town, everybody says “comment for the link”.<br>Except me. Huss, huss, huss. 🤫</h3>
 
 <p align="center">
   <b>AI and Automation Engineer</b> · Pune, India
@@ -23,7 +23,7 @@
 
 ### 🐱 nogatekeep
 
-The real names and links of the Claude skills, MCP servers, plugins and AI tools that reels keep hiding. Free, and built with Claude.
+The real names and links of the Claude skills, MCP servers, plugins and AI tools that reels keep hiding. Free for everyone.
 
 - 🔁 Rankings refresh by themselves about every 30 minutes
 - 🛡️ New tools are found, safety-checked and added automatically
